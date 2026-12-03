@@ -1,5 +1,5 @@
 const prefix = 'funland-shell-'
-const cacheName = prefix + '47d6c77dea66'
+const cacheName = prefix + '3562b3a9ae16'
 const root = new URL('./', self.registration.scope)
 
 self.addEventListener('install', event => {
