@@ -138,7 +138,7 @@ export default function Home() {
         <p className="hero-aside" role="status">{clapback ? 'IT WAS FOGGY. HE SHOWED UP. THE GIFTS ARRIVED. REST.' : 'press it. you know you want to.'}</p>
         <a className="button solid" href="#fog-lab" onClick={event => { event.preventDefault(); document.getElementById('fog-lab').scrollIntoView({ behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth', block: 'start' }) }}>Control the fog 🌫️</a>
       </div>
-      <div className="hero-meme"><span className="meme-top">THEY CALLED HIM A FRAUD</span><div className="hero-deer" aria-hidden="true">🦌<span>🔴</span></div><span className="goat-seal">certified<br/>weather abuser</span><strong className="meme-bottom">THEN ASKED HIM<br/>FOR DIRECTIONS</strong><span className="meme-credit">8 passengers. 1 headlight.</span></div>
+      <div className="hero-meme"><span className="meme-top">THEY CALLED HIM A FRAUD</span><div className="hero-deer" aria-hidden="true">🦌<span>🔴</span></div><span className="goat-seal">certified<br/>weather<br/>abuser</span><strong className="meme-bottom">THEN ASKED HIM<br/>FOR DIRECTIONS</strong><span className="meme-credit">8 passengers. 1 headlight.</span></div>
     </section>
     <div className="agenda-strip"><span>100% AGENDA</span><span>0% SHAME</span><span>∞ NOSE DIFF</span></div>
     <Lore/>
